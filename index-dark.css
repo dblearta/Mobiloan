@@ -1,0 +1,154 @@
+.body{
+    background: #5a5754;
+}
+
+nav{
+    display: flex;
+    background-color: #403D39;
+}
+
+nav ul{
+    margin-left: 300px;
+    margin-right: 300px;
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+}
+
+nav li{
+    list-style-type: none;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ECE7E2;
+}
+
+.btn{
+    height: 40px;
+    margin-top: 9px;
+    margin-left: 200px;
+}
+
+.btn a{
+    color: black;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: #ECE7E2;
+}
+
+#active{
+    text-decoration: underline;
+    color: #ECE7E2;
+}
+
+.hero-content {
+    margin-top: -22px;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/005/628/744/original/city-skyscrapers-at-night-video.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+.hero-content h1{
+    padding-top: 140px;
+    text-align: center;
+}
+
+.hero-content p{
+    color: #ECE7E2;
+    text-align: center;
+}
+
+.container{
+    margin-top: -130px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    background-color: #403D39;
+}
+
+.container h1{
+    color: #4A7766;
+    padding-left: 30px;
+}
+
+.container p{
+    color: #4A7766;
+    padding-left: 30px;
+}
+
+.container-content{    
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    background-color: #28332f;
+}
+
+.container-content p{
+    color: #000000;
+}
+
+.card-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin-top: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: #28332f;
+}
+
+.cards{
+    background: #5a5754;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: transform 0.3s ease;
+}
+
+.cards-img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cards:hover{
+    transform: translateY(-10px);
+}
+
+.cards p{
+    color: #000000;
+}
+
+footer{
+    margin-top: 30px;
+    padding: 10px;
+    padding-top: 15px;
+    padding-bottom: 40px;
+    text-align: center;
+    color: #ECE7E2;
+    background-color: #403D39;
+}

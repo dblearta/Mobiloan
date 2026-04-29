@@ -1,0 +1,151 @@
+nav{
+    display: flex;
+    background-color: #4A7766;
+    height: 60px;
+}
+
+nav ul{
+    margin-left: 300px;
+    margin-right: 300px;
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+}
+
+nav li{
+    list-style-type: none;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ECE7E2;
+}
+
+.btn{
+    height: 40px;
+    margin-top: 9px;
+    margin-left: 200px;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: #ECE7E2;
+}
+
+#active{
+    text-decoration: underline;
+    color: #ECE7E2;
+}
+
+.location{
+    display: flex;
+    justify-content: center;
+}
+
+img{
+    margin-top: 10px;
+}
+
+.adress{
+    margin-top: 50px;
+    margin-left: 10px;
+    color: #4A7766;
+}
+
+.container-wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-h2{
+    padding-right: 500px;
+    padding-top: 50px;
+    color: #4A7766;
+}
+
+form{
+    margin-left: 300px;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 500px;
+    background: #4A7766;
+}
+
+.send-button{
+    margin-left: 25px;
+    border: none;
+    padding: 6px;
+    width: 130px;
+    background: #375147;
+    color: white;
+}
+
+
+form input, textarea{
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+#message{
+    width: 415px;
+    height: 100px;
+}
+
+.glass-card {
+    background: #4A7766;
+    backdrop-filter: blur(15px);
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 30px;
+    margin-right: 340px;
+    margin-top: 50px;
+}
+
+.support-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.support-item.active {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid var(--primary);
+}
+
+.badge {
+    background: #4cd137;
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+footer{
+    margin-top: 30px;
+    padding: 10px;
+    padding-top: 15px;
+    padding-bottom: 40px;
+    text-align: center;
+    color: #ECE7E2;
+    background-color: #4A7766;
+}
